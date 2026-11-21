@@ -2,7 +2,7 @@
 
 AT-202 was **-71 degC** (spec high -72), sampled at SP-product on 2026-10-27 17:00 UTC.
 
-penguineer 0.5.0, run 20261114T132002Z-0eb754.
+penguineer 0.5.0, run 20261121T142925Z-d44229.
 
 ## Summary
 
@@ -18,7 +18,7 @@ _Summary from the template._
 | # | Cause | Kind | Score | Confidence | Summary |
 |---|---|---|---|---|---|
 | 1 | `FT-101` | process | 0.41 | medium | FT-101 (S-H2) ran 1.24 Nm3/h high from 2026-10-27 14:00, 0 min upstream of the sample point. |
-| 2 | `TT-301` | process | 0.40 | medium | TT-301 (E-301) ran 12.3 degC high from 2026-10-27 14:00, 0 min upstream of the sample point. |
+| 2 | `TT-301` | process | 0.41 | medium | TT-301 (E-301) ran 12.3 degC high from 2026-10-27 14:00, 0 min upstream of the sample point. |
 | 3 | `JT-001` | process | 0.35 | medium | JT-001 (EL-101) ran 24.9 % high from 2026-10-27 14:00, 0 min upstream of the sample point. |
 | 4 | `D-401` | unmeasured disturbance | 0.20 | low | no measured tag upstream moved enough to explain AT-202; something unmeasured changed in D-401 or just before the sample (a catalyst, a fouled surface, a feed component nobody analyzes) |
 
@@ -26,9 +26,9 @@ _Summary from the template._
 
 Path: S-H2 → S-feed → R-201 → V-301 → E-301 → D-401 → S-product, dead time 0 min.
 
-- effect size: 0.12, median moved 1.24 (+2.5 reference scales)
+- effect size: 0.14, median moved 1.24 (+2.5 reference scales)
 - onset: not run, no quality onset
-- lag correlation: 0.88, r = +0.88 over 12 earlier lab results
+- lag correlation: 0.88, r = +0.88 over 11 earlier lab results
 
 ![#1 FT-101 shifted 0 min](evidence/01-FT-101.png)
 
@@ -36,9 +36,9 @@ Path: S-H2 → S-feed → R-201 → V-301 → E-301 → D-401 → S-product, dea
 
 Path: E-301 → D-401 → S-product, dead time 0 min.
 
-- effect size: 0.08, median moved 12.3 (+2.3 reference scales)
+- effect size: 0.11, median moved 12.3 (+2.4 reference scales)
 - onset: not run, no quality onset
-- lag correlation: 0.93, r = +0.93 over 12 earlier lab results
+- lag correlation: 0.91, r = +0.91 over 11 earlier lab results
 
 ![#2 TT-301 shifted 0 min](evidence/02-TT-301.png)
 
@@ -46,9 +46,9 @@ Path: E-301 → D-401 → S-product, dead time 0 min.
 
 Path: EL-101 → S-H2 → S-feed → R-201 → V-301 → E-301 → D-401 → S-product, dead time 0 min.
 
-- effect size: 0.03, median moved 24.9 (+2.1 reference scales)
+- effect size: 0.04, median moved 24.9 (+2.2 reference scales)
 - onset: not run, no quality onset
-- lag correlation: 0.89, r = +0.89 over 12 earlier lab results
+- lag correlation: 0.88, r = +0.88 over 11 earlier lab results
 
 ![#3 JT-001 shifted 0 min](evidence/03-JT-001.png)
 
@@ -72,5 +72,5 @@ Path: D-401 → S-product, dead time 0 min.
 - Candidates tested: 6 tags on a 600 s grid
 - Confidence: Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).
 - Note: some flows_to edges have no dead time; they count as 0 min
-- Note: 100 earlier lots skipped: different regime
+- Note: 68 earlier lots skipped: different regime
 - Note: no online analyzer on the sampled stream: onset and correlation tests skipped

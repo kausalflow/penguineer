@@ -2,7 +2,7 @@
 
 AT-201 was **96.1 %** (spec low 99.5), sampled at SP-product on 2026-11-04 14:00 UTC.
 
-penguineer 0.5.0, run 20261114T132001Z-3504cf.
+penguineer 0.5.0, run 20261121T142925Z-891173.
 
 ## Summary
 

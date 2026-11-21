@@ -1,7 +1,7 @@
 {
   "penguineer_version": "0.5.0",
-  "run_id": "20261114T132000Z-31e175",
-  "created_at": "2026-11-14T13:20:01Z",
+  "run_id": "20261121T142923Z-034487",
+  "created_at": "2026-11-21T14:29:25Z",
   "event": {
     "lot": "S20261025T2300",
     "property": "AT-201",
@@ -30,22 +30,22 @@
   },
   "reference": [
     {
-      "lot": "S20261013T1100",
-      "start": "2026-10-13T08:00:00Z",
-      "end": "2026-10-13T11:01:00Z",
-      "value": 99.6
+      "lot": "S20261026T1700",
+      "start": "2026-10-26T14:00:00Z",
+      "end": "2026-10-26T17:01:00Z",
+      "value": 99.5
     },
     {
-      "lot": "S20261013T0800",
-      "start": "2026-10-13T05:00:00Z",
-      "end": "2026-10-13T08:01:00Z",
-      "value": 99.6
+      "lot": "S20261026T2000",
+      "start": "2026-10-26T17:00:00Z",
+      "end": "2026-10-26T20:01:00Z",
+      "value": 99.5
     },
     {
-      "lot": "S20261013T0500",
-      "start": "2026-10-13T02:00:00Z",
-      "end": "2026-10-13T05:01:00Z",
-      "value": 99.6
+      "lot": "S20261026T2300",
+      "start": "2026-10-26T20:00:00Z",
+      "end": "2026-10-26T23:01:00Z",
+      "value": 99.5
     }
   ],
   "grid_step_s": 600.0,
@@ -71,12 +71,60 @@
       "ruled_out": [],
       "health_warnings": [],
       "evidence": [
-        "E002"
+        "E003"
       ],
       "summary": "The regime changed from 2026-10-25 17:40 to 20:40 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 2.3 h before the sample; the lot was made during it or right after it."
     },
     {
       "rank": 2,
+      "kind": "measurement_fault",
+      "cause_node": "TT-201",
+      "cause_tag": "TT-201",
+      "direction": "changed",
+      "magnitude": null,
+      "unit": null,
+      "window_start": "2026-10-25T20:00:00Z",
+      "window_end": "2026-10-25T23:01:00Z",
+      "graph_path": [
+        "R-201",
+        "V-301",
+        "E-301",
+        "D-401",
+        "S-product"
+      ],
+      "dead_time_min": 0.0,
+      "tests": [
+        {
+          "name": "effect_size",
+          "strength": 0.25156598598289126,
+          "value": 3.01,
+          "detail": "median moved 3.64 (+3.0 reference scales)"
+        },
+        {
+          "name": "onset",
+          "strength": null,
+          "value": null,
+          "detail": "no quality onset"
+        },
+        {
+          "name": "lag_correlation",
+          "strength": null,
+          "value": null,
+          "detail": "not run"
+        }
+      ],
+      "score": 0.252,
+      "confidence": "medium",
+      "ruled_out": [],
+      "health_warnings": [],
+      "evidence": [
+        "E004",
+        "E002"
+      ],
+      "summary": "TT-201 may read wrong: loop:TIC-201 held it at its setpoint by moving its output 3.64, nothing measured upstream moved, and AT-201 moved, so the true value may have left the setpoint"
+    },
+    {
+      "rank": 3,
       "kind": "unmeasured_disturbance",
       "cause_node": "D-401",
       "cause_tag": null,
@@ -97,11 +145,47 @@
       "health_warnings": [],
       "evidence": [],
       "summary": "no measured tag upstream moved enough to explain AT-201; something unmeasured changed in D-401 or just before the sample (a catalyst, a fouled surface, a feed component nobody analyzes)"
+    },
+    {
+      "rank": 4,
+      "kind": "unmeasured_disturbance",
+      "cause_node": "R-201",
+      "cause_tag": null,
+      "direction": "changed",
+      "magnitude": null,
+      "unit": null,
+      "window_start": "2026-10-25T20:00:00Z",
+      "window_end": "2026-10-25T23:01:00Z",
+      "graph_path": [
+        "R-201",
+        "V-301",
+        "E-301",
+        "D-401",
+        "S-product"
+      ],
+      "dead_time_min": 0.0,
+      "tests": [],
+      "score": 0.05,
+      "confidence": "low",
+      "ruled_out": [],
+      "health_warnings": [],
+      "evidence": [
+        "E002"
+      ],
+      "summary": "something upstream of loop:TIC-201 disturbed R-201; the loop absorbed it"
     }
   ],
   "ruled_out": [
     {
       "cause": "TT-201",
+      "reason": "held at setpoint by loop:TIC-201 while its output moved 3.64 (+3.0 reference scales)"
+    },
+    {
+      "cause": "TT-301",
+      "reason": "moved with the regime change"
+    },
+    {
+      "cause": "TT-200",
       "reason": "moved with the regime change"
     },
     {
@@ -113,16 +197,8 @@
       "reason": "moved with the regime change"
     },
     {
-      "cause": "TT-301",
-      "reason": "did not move in the lot"
-    },
-    {
-      "cause": "TT-200",
-      "reason": "did not move in the lot"
-    },
-    {
       "cause": "JT-001",
-      "reason": "did not move in the lot"
+      "reason": "moved with the regime change"
     }
   ],
   "evidence": [
@@ -135,155 +211,33 @@
     },
     {
       "id": "E002",
+      "kind": "loop",
+      "title": "loop:TIC-201 absorbed a disturbance: TT-201 held, output moved 3.64",
+      "path": null,
+      "data": {
+        "loop": "loop:TIC-201",
+        "op_delta": 3.6427,
+        "op_z": 3.006263943931565
+      }
+    },
+    {
+      "id": "E003",
       "kind": "plot",
       "title": "#1 DRY.bypass shifted 0 min",
       "path": "evidence/01-DRY.bypass.png",
+      "data": {}
+    },
+    {
+      "id": "E004",
+      "kind": "plot",
+      "title": "#2 TT-201 shifted 0 min",
+      "path": "evidence/02-TT-201.png",
       "data": {}
     }
   ],
   "health": [
     {
       "id": "H0001",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-12T04:30:00Z",
-      "end": "2026-10-12T05:30:00Z",
-      "n_samples": 7,
-      "detail": "value frozen at 100 for 60 min",
-      "metrics": {
-        "duration_s": 3600.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0002",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-13T02:00:00Z",
-      "end": "2026-10-13T03:40:00Z",
-      "n_samples": 11,
-      "detail": "value frozen at 100 for 100 min",
-      "metrics": {
-        "duration_s": 6000.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0003",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-13T07:00:00Z",
-      "end": "2026-10-13T08:10:00Z",
-      "n_samples": 8,
-      "detail": "value frozen at 100 for 70 min",
-      "metrics": {
-        "duration_s": 4200.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0004",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-16T07:20:00Z",
-      "end": "2026-10-16T08:40:00Z",
-      "n_samples": 9,
-      "detail": "value frozen at 100 for 80 min",
-      "metrics": {
-        "duration_s": 4800.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0005",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-16T12:20:00Z",
-      "end": "2026-10-16T13:30:00Z",
-      "n_samples": 8,
-      "detail": "value frozen at 100 for 70 min",
-      "metrics": {
-        "duration_s": 4200.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0006",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-17T04:20:00Z",
-      "end": "2026-10-17T05:30:00Z",
-      "n_samples": 8,
-      "detail": "value frozen at 100 for 70 min",
-      "metrics": {
-        "duration_s": 4200.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0007",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-17T09:50:00Z",
-      "end": "2026-10-17T10:50:00Z",
-      "n_samples": 7,
-      "detail": "value frozen at 100 for 60 min",
-      "metrics": {
-        "duration_s": 3600.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0008",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-19T06:50:00Z",
-      "end": "2026-10-19T08:00:00Z",
-      "n_samples": 8,
-      "detail": "value frozen at 100 for 70 min",
-      "metrics": {
-        "duration_s": 4200.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0009",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-24T13:00:00Z",
-      "end": "2026-10-24T14:00:00Z",
-      "n_samples": 7,
-      "detail": "value frozen at 100 for 60 min",
-      "metrics": {
-        "duration_s": 3600.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0010",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-24T17:30:00Z",
-      "end": "2026-10-24T18:50:00Z",
-      "n_samples": 9,
-      "detail": "value frozen at 100 for 80 min",
-      "metrics": {
-        "duration_s": 4800.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0011",
       "tag": "JT-001",
       "check": "flatline",
       "severity": "warning",
@@ -295,15 +249,44 @@
         "duration_s": 4200.0,
         "value": 100.0
       }
+    },
+    {
+      "id": "H0002",
+      "tag": "JT-001",
+      "check": "flatline",
+      "severity": "warning",
+      "start": "2026-10-26T17:10:00Z",
+      "end": "2026-10-26T18:10:00Z",
+      "n_samples": 7,
+      "detail": "value frozen at 100 for 60 min",
+      "metrics": {
+        "duration_s": 3600.0,
+        "value": 100.0
+      }
+    },
+    {
+      "id": "H0003",
+      "tag": "JT-001",
+      "check": "flatline",
+      "severity": "warning",
+      "start": "2026-10-28T19:20:00Z",
+      "end": "2026-10-28T20:30:00Z",
+      "n_samples": 8,
+      "detail": "value frozen at 100 for 70 min",
+      "metrics": {
+        "duration_s": 4200.0,
+        "value": 100.0
+      }
     }
   ],
   "notes": [
     "some flows_to edges have no dead time; they count as 0 min",
     "the lot spans a regime change; it counts as the regime it ended in",
-    "98 earlier lots skipped: different regime",
-    "AT-201 started to move with lot S20261013T1100, before it left spec",
+    "66 earlier lots skipped: different regime",
+    "no in-spec lot of AT-201 before S20261025T2300 in the same regime: compared with the in-spec lots after it (S20261026T1700, S20261026T2000, S20261026T2300)",
     "the regime changed from 2026-10-25 17:40 to 20:40 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 2.3 h before the sample",
-    "no online analyzer on the sampled stream: onset and correlation tests skipped"
+    "no online analyzer on the sampled stream: onset and correlation tests skipped",
+    "FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day"
   ],
   "calibration": "Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).",
   "summary": {
@@ -313,9 +296,18 @@
         "cause": "DRY.bypass",
         "confidence": "high",
         "evidence": [
-          "E002"
+          "E003"
         ],
         "sentence": "The regime changed from 2026-10-25 17:40 to 20:40 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 2.3 h before the sample; the lot was made during it or right after it."
+      },
+      {
+        "cause": "TT-201",
+        "confidence": "medium",
+        "evidence": [
+          "E004",
+          "E002"
+        ],
+        "sentence": "TT-201 may read wrong: loop:TIC-201 held it at its setpoint by moving its output 3.64, nothing measured upstream moved, and AT-201 moved, so the true value may have left the setpoint"
       },
       {
         "cause": "D-401",

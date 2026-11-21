@@ -2,7 +2,7 @@
 
 AT-202 was **-71 degC** (spec high -72), sampled at SP-product on 2026-10-29 17:00 UTC.
 
-penguineer 0.5.0, run 20261114T132002Z-096d73.
+penguineer 0.5.0, run 20261121T142926Z-49feac.
 
 ## Summary
 
