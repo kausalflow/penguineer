@@ -35,7 +35,7 @@
 <body>
 <main>
 <h1>Lot S20261025T2300: AT-201 low</h1>
-<div class="meta">penguineer 0.5.0 · run 20261121T142923Z-034487 · 2026-11-21 14:29 UTC</div>
+<div class="meta">penguineer 0.5.0 · run 20261128T152112Z-30ddb2 · 2026-11-28 15:21 UTC</div>
 
 <p class="lead">
   AT-201 was <span class="bad">94.2 %</span>
@@ -101,7 +101,7 @@
   <tr><th>Candidates tested</th><td>6 tags, on a 600 s grid in material time</td></tr>
   <tr><th>Confidence</th><td>Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).</td></tr>
 </table>
-<ul><li>some flows_to edges have no dead time; they count as 0 min</li><li>the lot spans a regime change; it counts as the regime it ended in</li><li>66 earlier lots skipped: different regime</li><li>no in-spec lot of AT-201 before S20261025T2300 in the same regime: compared with the in-spec lots after it (S20261026T1700, S20261026T2000, S20261026T2300)</li><li>the regime changed from 2026-10-25 17:40 to 20:40 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 2.3 h before the sample</li><li>no online analyzer on the sampled stream: onset and correlation tests skipped</li><li>FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day</li></ul>
+<ul><li>some flows_to edges have no dead time; they count as 0 min</li><li>the lot spans a regime change; it counts as the regime it ended in</li><li>9 earlier lots skipped: different regime</li><li>no in-spec lot of AT-201 before S20261025T2300 in the same regime: compared with the in-spec lots after it (S20261026T1700, S20261026T2000, S20261026T2300)</li><li>the regime changed from 2026-10-25 17:40 to 20:40 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 2.3 h before the sample</li><li>no online analyzer on the sampled stream: onset and correlation tests skipped</li><li>FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day</li></ul>
 <h2>Data health on the candidate tags</h2>
 <table>
   <tr><th>ID</th><th>Tag</th><th>Check</th><th>Severity</th><th>From</th><th>Detail</th></tr>

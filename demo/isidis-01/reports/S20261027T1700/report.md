@@ -2,7 +2,7 @@
 
 AT-202 was **-71 degC** (spec high -72), sampled at SP-product on 2026-10-27 17:00 UTC.
 
-penguineer 0.5.0, run 20261121T142925Z-d44229.
+penguineer 0.5.0, run 20261128T152114Z-bf0f8e.
 
 ## Summary
 
@@ -72,5 +72,5 @@ Path: D-401 → S-product, dead time 0 min.
 - Candidates tested: 6 tags on a 600 s grid
 - Confidence: Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).
 - Note: some flows_to edges have no dead time; they count as 0 min
-- Note: 68 earlier lots skipped: different regime
+- Note: 11 earlier lots skipped: different regime
 - Note: no online analyzer on the sampled stream: onset and correlation tests skipped

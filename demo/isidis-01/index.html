@@ -32,12 +32,12 @@ pre { background: var(--panel); border: 1px solid var(--line); border-radius: 6p
 <a href="https://homeostat.kausalflow.com/live/">Homeostat Live</a> isidis-01, a simulated methane
 plant that publishes its sensor data, lab results and data dictionary. Nobody edits these
 results: this page is what the open-source engine says, right or wrong.</p>
-<div class="box">Run 2026-11-21 14:29 UTC from commit <a href="https://github.com/kausalflow/penguineer/commit/c7f61afa9b98c848dc0cffe4136fc70306c36112"><code>c7f61af</code></a>.
-Reports: <a href="reports/S20261025T2300/report.html">S20261025T2300</a>, <a href="reports/S20261027T1700/report.html">S20261027T1700</a>, <a href="reports/S20261029T1700/report.html">S20261029T1700</a>, <a href="reports/S20261101T1700/report.html">S20261101T1700</a>, <a href="reports/S20261104T1400/report.html">S20261104T1400</a>. All lab samples with their grade: <a href="lots.csv">lots.csv</a>.
+<div class="box">Run 2026-11-28 15:21 UTC from commit <a href="https://github.com/kausalflow/penguineer/commit/c7f61afa9b98c848dc0cffe4136fc70306c36112"><code>c7f61af</code></a>.
+Reports: <a href="reports/S20261025T2300/report.html">S20261025T2300</a>, <a href="reports/S20261027T1700/report.html">S20261027T1700</a>, <a href="reports/S20261029T1700/report.html">S20261029T1700</a>, <a href="reports/S20261104T1400/report.html">S20261104T1400</a>, <a href="reports/S20261115T1100/report.html">S20261115T1100</a>. All lab samples with their grade: <a href="lots.csv">lots.csv</a>.
 How it works: <a href="https://kausalflow.com/penguineer/guides/homeostat-live/">Homeostat Live
 guide</a>.</div>
 <h2>investigate on Homeostat Live isidis-01</h2>
-<p>Window 2026-10-17 14:00 to 2026-11-21 14:00 UTC. 217 lab samples, 2026-10-17 14:00 to 2026-11-13 14:00.</p>
+<p>Window 2026-10-24 15:00 to 2026-11-28 15:00 UTC. 216 lab samples, 2026-10-24 17:00 to 2026-11-20 14:00.</p>
 <table>
 <thead>
 <tr>
@@ -54,7 +54,7 @@ guide</a>.</div>
 </tr>
 <tr>
 <td>feedstock</td>
-<td style="text-align: right;">141</td>
+<td style="text-align: right;">121</td>
 <td style="text-align: right;">5</td>
 </tr>
 <tr>
@@ -64,14 +64,14 @@ guide</a>.</div>
 </tr>
 <tr>
 <td>surface fuel</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">2</td>
 </tr>
 </tbody>
 </table>
-<p>Grade changes (H2.rate ramps): surface fuel to feedstock 10-17 21:10-23:40; feedstock to surface fuel 10-25 17:50-19:10; surface fuel to propellant 10-25 19:20-20:40; propellant to surface fuel 10-29 23:50-01:10; surface fuel to feedstock 10-30 01:20-02:40; feedstock to surface fuel 11-04 09:20-10:40; surface fuel to propellant 11-04 10:50-12:10; propellant to surface fuel 11-08 20:40-22:00; surface fuel to feedstock 11-08 22:10-23:30; feedstock to surface fuel 11-15 08:00-10:30; surface fuel to feedstock 11-18 03:10-05:40</p>
+<p>Grade changes (H2.rate ramps): feedstock to surface fuel 10-25 17:50-19:10; surface fuel to propellant 10-25 19:20-20:40; propellant to surface fuel 10-29 23:50-01:10; surface fuel to feedstock 10-30 01:20-02:40; feedstock to surface fuel 11-04 09:20-10:40; surface fuel to propellant 11-04 10:50-12:10; propellant to surface fuel 11-08 20:40-22:00; surface fuel to feedstock 11-08 22:10-23:30; feedstock to surface fuel 11-15 08:00-10:30; surface fuel to feedstock 11-18 03:10-05:40; feedstock to surface fuel 11-22 03:40-05:00; surface fuel to propellant 11-22 05:10-06:30</p>
 <p>Tags (role): JT-001 (measurement), FT-101 (measurement), H2.rate (setting), FIC-101.rsp (setpoint), FIC-101.out (output), FIC-101.mode (mode), FFC-102.ratio (setting), FFC-102.out (setpoint), FT-102 (measurement), FIC-102.out (output), FIC-102.mode (mode), TT-201 (measurement), TIC-201.sp (setpoint), TIC-201.out (output), TIC-201.mode (mode), TT-200 (measurement), TT-301 (measurement), DRY.bypass (setting)</p>
-<p>7 off-spec episodes (off-spec lots, broken by more than 3 in-spec lots). Severity is the worst lot's distance outside the range, in range widths; marginal means every lot was within lab accuracy of the limit; h after change is hours from the last grade change to the first lot.</p>
+<p>8 off-spec episodes (off-spec lots, broken by more than 3 in-spec lots). Severity is the worst lot's distance outside the range, in range widths; marginal means every lot was within lab accuracy of the limit; h after change is hours from the last grade change to the first lot.</p>
 <table>
 <thead>
 <tr>
@@ -180,6 +180,19 @@ guide</a>.</div>
 <td></td>
 <td style="text-align: right;">1.8</td>
 </tr>
+<tr>
+<td>S20261115T1100</td>
+<td>S20261115T1400</td>
+<td style="text-align: right;">2</td>
+<td>surface fuel</td>
+<td>AT-201, AT-202</td>
+<td>S20261115T1100</td>
+<td style="text-align: right;">91.4</td>
+<td style="text-align: right;">-42.5</td>
+<td style="text-align: right;">2.30</td>
+<td></td>
+<td style="text-align: right;">0.5</td>
+</tr>
 </tbody>
 </table>
 <h2>Episode S20261025T2300 (propellant)</h2>
@@ -204,7 +217,7 @@ ruled out:
   JT-001: moved with the regime change
 note: some flows_to edges have no dead time; they count as 0 min
 note: the lot spans a regime change; it counts as the regime it ended in
-note: 66 earlier lots skipped: different regime
+note: 9 earlier lots skipped: different regime
 note: no in-spec lot of AT-201 before S20261025T2300 in the same regime: compared with the in-spec lots after it (S20261026T1700, S20261026T2000, S20261026T2300)
 note: the regime changed from 2026-10-25 17:40 to 20:40 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 2.3 h before the sample
 note: no online analyzer on the sampled stream: onset and correlation tests skipped
@@ -235,6 +248,32 @@ note: no online analyzer on the sampled stream: onset and correlation tests skip
 note: FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TIC-201.out, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day
 report: reports/S20261104T1400/report.html
 </code></pre>
+<h2>Episode S20261115T1100 (surface fuel)</h2>
+<p>Lot S20261115T1100, sampled 0.5 h after a grade change:</p>
+<pre><code class="language-text">investigate: lot S20261115T1100, AT-202 -42.5 degC (spec &lt;= -48), sampled 2026-11-15 11:00 at SP-product
+
+  #1 DRY.bypass  high   score 1.00  regime_change
+     The regime changed from 2026-11-15 07:40 to 10:40 (DRY.bypass 0.9 to 0.03, H2.rate 14 to 9, TIC-201.sp 435 to 395), 0.3 h before the sample; the lot was made during it or right after it.
+
+ruled out:
+  TT-201: follows the loop:TIC-201 setpoint change
+  FT-102: follows the loop:FIC-102 setpoint change
+  FT-101: follows the loop:FIC-101 setpoint change
+  TT-301: moved with the regime change
+  TT-200: moved with the regime change
+  JT-001: moved with the regime change
+  TIC-201.sp: moved with the regime change
+  FFC-102.out: moved with the regime change
+  FIC-101.rsp: moved with the regime change
+note: some flows_to edges have no dead time; they count as 0 min
+note: the lot spans a regime change; it counts as the regime it ended in
+note: 173 earlier lots skipped: different regime
+note: no in-spec lot of AT-202 before S20261115T1100 in the same regime: compared with the in-spec lots after it (S20261115T1400, S20261115T1700, S20261115T2000)
+note: the regime changed from 2026-11-15 07:40 to 10:40 (DRY.bypass 0.9 to 0.03, H2.rate 14 to 9, TIC-201.sp 435 to 395), 0.3 h before the sample
+note: no online analyzer on the sampled stream: onset and correlation tests skipped
+note: FFC-102.out, FIC-101.out, FIC-101.rsp, FIC-102.out, FT-101, FT-102, JT-001, TIC-201.out, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day
+report: reports/S20261115T1100/report.html
+</code></pre>
 <h2>Episode S20261027T1700 (propellant)</h2>
 <p>Lot S20261027T1700:</p>
 <pre><code class="language-text">investigate: lot S20261027T1700, AT-202 -71 degC (spec &lt;= -72), sampled 2026-10-27 17:00 at SP-product
@@ -253,7 +292,7 @@ ruled out:
   TT-200: did not move in the lot
   FT-102: did not move in the lot
 note: some flows_to edges have no dead time; they count as 0 min
-note: 68 earlier lots skipped: different regime
+note: 11 earlier lots skipped: different regime
 note: no online analyzer on the sampled stream: onset and correlation tests skipped
 report: reports/S20261027T1700/report.html
 </code></pre>
@@ -277,32 +316,10 @@ ruled out:
   FT-101: did not move in the lot
   JT-001: did not move in the lot
 note: some flows_to edges have no dead time; they count as 0 min
-note: 29 earlier lots skipped: different regime
+note: 11 earlier lots skipped: different regime
 note: no online analyzer on the sampled stream: onset and correlation tests skipped
 note: FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day
 report: reports/S20261029T1700/report.html
-</code></pre>
-<h2>Episode S20261101T1700 (feedstock)</h2>
-<p>Lot S20261101T1700:</p>
-<pre><code class="language-text">investigate: lot S20261101T1700, AT-201 80.5 % (spec &gt;= 81), sampled 2026-11-01 17:00 at SP-product
-
-  #1 TT-301  high   score 0.45  process
-     TT-301 (E-301) ran 13.9 degC high from 2026-11-01 14:00, 0 min upstream of the sample point.
-  #2 JT-001  medium score 0.38  process
-     JT-001 (EL-101) ran 24.8 % high from 2026-11-01 14:00, 0 min upstream of the sample point.
-  #3 FT-101  medium score 0.36  process
-     FT-101 (S-H2) ran 3.37 Nm3/h high from 2026-11-01 14:00, 0 min upstream of the sample point.
-  #4 FT-102  medium score 0.35  process
-     FT-102 (S-CO2) ran 0.842 Nm3/h high from 2026-11-01 14:00, 0 min upstream of the sample point.
-  #5 TT-200  medium score 0.27  process
-     TT-200 (S-feed) ran 9.43 degC low from 2026-11-01 14:00, 0 min upstream of the sample point.
-
-ruled out:
-  TT-201: did not move in the lot
-note: some flows_to edges have no dead time; they count as 0 min
-note: 36 earlier lots skipped: different regime
-note: no online analyzer on the sampled stream: onset and correlation tests skipped
-report: reports/S20261101T1700/report.html
 </code></pre>
 </main>
 </body>

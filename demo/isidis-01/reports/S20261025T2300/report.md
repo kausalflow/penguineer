@@ -2,7 +2,7 @@
 
 AT-201 was **94.2 %** (spec low 99.5), sampled at SP-product on 2026-10-25 23:00 UTC.
 
-penguineer 0.5.0, run 20261121T142923Z-034487.
+penguineer 0.5.0, run 20261128T152112Z-30ddb2.
 
 ## Summary
 
@@ -70,7 +70,7 @@ Path: R-201 → V-301 → E-301 → D-401 → S-product, dead time 0 min.
 - Confidence: Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).
 - Note: some flows_to edges have no dead time; they count as 0 min
 - Note: the lot spans a regime change; it counts as the regime it ended in
-- Note: 66 earlier lots skipped: different regime
+- Note: 9 earlier lots skipped: different regime
 - Note: no in-spec lot of AT-201 before S20261025T2300 in the same regime: compared with the in-spec lots after it (S20261026T1700, S20261026T2000, S20261026T2300)
 - Note: the regime changed from 2026-10-25 17:40 to 20:40 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 2.3 h before the sample
 - Note: no online analyzer on the sampled stream: onset and correlation tests skipped
