@@ -1,7 +1,7 @@
 {
   "penguineer_version": "0.5.0",
-  "run_id": "20261128T152114Z-8d451d",
-  "created_at": "2026-11-28T15:21:14Z",
+  "run_id": "20261205T152706Z-684970",
+  "created_at": "2026-12-05T15:27:06Z",
   "event": {
     "lot": "S20261104T1400",
     "property": "AT-201",
@@ -30,22 +30,22 @@
   },
   "reference": [
     {
-      "lot": "S20261029T2300",
-      "start": "2026-10-29T20:00:00Z",
-      "end": "2026-10-29T23:01:00Z",
+      "lot": "S20261105T0200",
+      "start": "2026-11-04T23:00:00Z",
+      "end": "2026-11-05T02:01:00Z",
+      "value": 99.5
+    },
+    {
+      "lot": "S20261105T0500",
+      "start": "2026-11-05T02:00:00Z",
+      "end": "2026-11-05T05:01:00Z",
       "value": 99.6
     },
     {
-      "lot": "S20261029T2000",
-      "start": "2026-10-29T17:00:00Z",
-      "end": "2026-10-29T20:01:00Z",
-      "value": 99.5
-    },
-    {
-      "lot": "S20261029T1700",
-      "start": "2026-10-29T14:00:00Z",
-      "end": "2026-10-29T17:01:00Z",
-      "value": 99.5
+      "lot": "S20261105T0800",
+      "start": "2026-11-05T05:00:00Z",
+      "end": "2026-11-05T08:01:00Z",
+      "value": 99.6
     }
   ],
   "grid_step_s": 600.0,
@@ -82,6 +82,10 @@
       "reason": "follows the loop:TIC-201 setpoint change"
     },
     {
+      "cause": "TT-301",
+      "reason": "moved with the regime change"
+    },
+    {
       "cause": "TT-200",
       "reason": "moved with the regime change"
     },
@@ -94,16 +98,12 @@
       "reason": "moved with the regime change"
     },
     {
-      "cause": "TIC-201.sp",
+      "cause": "JT-001",
       "reason": "moved with the regime change"
     },
     {
-      "cause": "TT-301",
-      "reason": "did not move in the lot"
-    },
-    {
-      "cause": "JT-001",
-      "reason": "did not move in the lot"
+      "cause": "TIC-201.sp",
+      "reason": "moved with the regime change"
     }
   ],
   "evidence": [
@@ -128,8 +128,8 @@
       "tag": "JT-001",
       "check": "flatline",
       "severity": "warning",
-      "start": "2026-10-28T19:20:00Z",
-      "end": "2026-10-28T20:30:00Z",
+      "start": "2026-11-05T22:40:00Z",
+      "end": "2026-11-05T23:50:00Z",
       "n_samples": 8,
       "detail": "value frozen at 100 for 70 min",
       "metrics": {
@@ -142,12 +142,12 @@
       "tag": "JT-001",
       "check": "flatline",
       "severity": "warning",
-      "start": "2026-10-30T16:50:00Z",
-      "end": "2026-10-30T17:50:00Z",
-      "n_samples": 7,
-      "detail": "value frozen at 100 for 60 min",
+      "start": "2026-11-06T18:30:00Z",
+      "end": "2026-11-06T19:40:00Z",
+      "n_samples": 8,
+      "detail": "value frozen at 100 for 70 min",
       "metrics": {
-        "duration_s": 3600.0,
+        "duration_s": 4200.0,
         "value": 100.0
       }
     },
@@ -156,26 +156,12 @@
       "tag": "JT-001",
       "check": "flatline",
       "severity": "warning",
-      "start": "2026-10-30T20:10:00Z",
-      "end": "2026-10-30T21:50:00Z",
-      "n_samples": 11,
-      "detail": "value frozen at 100 for 100 min",
+      "start": "2026-11-06T22:40:00Z",
+      "end": "2026-11-06T23:40:00Z",
+      "n_samples": 7,
+      "detail": "value frozen at 100 for 60 min",
       "metrics": {
-        "duration_s": 6000.0,
-        "value": 100.0
-      }
-    },
-    {
-      "id": "H0004",
-      "tag": "JT-001",
-      "check": "flatline",
-      "severity": "warning",
-      "start": "2026-10-31T21:10:00Z",
-      "end": "2026-10-31T22:20:00Z",
-      "n_samples": 8,
-      "detail": "value frozen at 100 for 70 min",
-      "metrics": {
-        "duration_s": 4200.0,
+        "duration_s": 3600.0,
         "value": 100.0
       }
     }
@@ -183,11 +169,11 @@
   "notes": [
     "some flows_to edges have no dead time; they count as 0 min",
     "the lot spans a regime change; it counts as the regime it ended in",
-    "43 earlier lots skipped: different regime",
-    "AT-201 started to move with lot S20261029T2300, before it left spec",
+    "30 earlier lots skipped: different regime",
+    "no in-spec lot of AT-201 before S20261104T1400 in the same regime: compared with the in-spec lots after it (S20261105T0200, S20261105T0500, S20261105T0800)",
     "the regime changed from 2026-11-04 09:10 to 12:10 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 1.8 h before the sample",
     "no online analyzer on the sampled stream: onset and correlation tests skipped",
-    "FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TIC-201.out, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day"
+    "FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day"
   ],
   "calibration": "Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).",
   "summary": {

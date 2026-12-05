@@ -2,7 +2,7 @@
 
 AT-202 was **-42.5 degC** (spec high -48), sampled at SP-product on 2026-11-15 11:00 UTC.
 
-penguineer 0.5.0, run 20261128T152114Z-16a234.
+penguineer 0.5.0, run 20261205T152707Z-634a89.
 
 ## Summary
 
@@ -46,7 +46,7 @@ Path: DRY.bypass, dead time 0 min.
 - Confidence: Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).
 - Note: some flows_to edges have no dead time; they count as 0 min
 - Note: the lot spans a regime change; it counts as the regime it ended in
-- Note: 173 earlier lots skipped: different regime
+- Note: 117 earlier lots skipped: different regime
 - Note: no in-spec lot of AT-202 before S20261115T1100 in the same regime: compared with the in-spec lots after it (S20261115T1400, S20261115T1700, S20261115T2000)
 - Note: the regime changed from 2026-11-15 07:40 to 10:40 (DRY.bypass 0.9 to 0.03, H2.rate 14 to 9, TIC-201.sp 435 to 395), 0.3 h before the sample
 - Note: no online analyzer on the sampled stream: onset and correlation tests skipped

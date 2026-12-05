@@ -35,7 +35,7 @@
 <body>
 <main>
 <h1>Lot S20261104T1400: AT-201 low</h1>
-<div class="meta">penguineer 0.5.0 · run 20261128T152114Z-8d451d · 2026-11-28 15:21 UTC</div>
+<div class="meta">penguineer 0.5.0 · run 20261205T152706Z-684970 · 2026-12-05 15:27 UTC</div>
 
 <p class="lead">
   AT-201 was <span class="bad">96.1 %</span>
@@ -61,22 +61,22 @@
 <h2>Ruled out</h2>
 <table>
   <tr><th>Candidate</th><th>Why</th></tr>
-<tr><td><code>TT-201</code></td><td>follows the loop:TIC-201 setpoint change</td></tr><tr><td><code>TT-200</code></td><td>moved with the regime change</td></tr><tr><td><code>FT-102</code></td><td>moved with the regime change</td></tr><tr><td><code>FT-101</code></td><td>moved with the regime change</td></tr><tr><td><code>TIC-201.sp</code></td><td>moved with the regime change</td></tr><tr><td><code>TT-301</code></td><td>did not move in the lot</td></tr><tr><td><code>JT-001</code></td><td>did not move in the lot</td></tr></table>
+<tr><td><code>TT-201</code></td><td>follows the loop:TIC-201 setpoint change</td></tr><tr><td><code>TT-301</code></td><td>moved with the regime change</td></tr><tr><td><code>TT-200</code></td><td>moved with the regime change</td></tr><tr><td><code>FT-102</code></td><td>moved with the regime change</td></tr><tr><td><code>FT-101</code></td><td>moved with the regime change</td></tr><tr><td><code>JT-001</code></td><td>moved with the regime change</td></tr><tr><td><code>TIC-201.sp</code></td><td>moved with the regime change</td></tr></table>
 
 <h2>How this was worked out</h2>
 <table>
   <tr><th>Lot window</th><td>2026-11-04 11:00 to 2026-11-04 14:01 at S-product</td></tr>
   <tr><th>Quality onset</th><td>unknown</td></tr>
   <tr><th>Regime</th><td>DRY.bypass = 0, FFC-102.ratio = 0.25, FIC-101.mode = 2, FIC-102.mode = 2, H2.rate = 4, TIC-201.mode = 1, TIC-201.sp = 340</td></tr>
-  <tr><th>Reference lots</th><td>S20261029T2300 (99.6), S20261029T2000 (99.5), S20261029T1700 (99.5)</td></tr>
+  <tr><th>Reference lots</th><td>S20261105T0200 (99.5), S20261105T0500 (99.6), S20261105T0800 (99.6)</td></tr>
   <tr><th>Candidates tested</th><td>6 tags, on a 600 s grid in material time</td></tr>
   <tr><th>Confidence</th><td>Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).</td></tr>
 </table>
-<ul><li>some flows_to edges have no dead time; they count as 0 min</li><li>the lot spans a regime change; it counts as the regime it ended in</li><li>43 earlier lots skipped: different regime</li><li>AT-201 started to move with lot S20261029T2300, before it left spec</li><li>the regime changed from 2026-11-04 09:10 to 12:10 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 1.8 h before the sample</li><li>no online analyzer on the sampled stream: onset and correlation tests skipped</li><li>FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TIC-201.out, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day</li></ul>
+<ul><li>some flows_to edges have no dead time; they count as 0 min</li><li>the lot spans a regime change; it counts as the regime it ended in</li><li>30 earlier lots skipped: different regime</li><li>no in-spec lot of AT-201 before S20261104T1400 in the same regime: compared with the in-spec lots after it (S20261105T0200, S20261105T0500, S20261105T0800)</li><li>the regime changed from 2026-11-04 09:10 to 12:10 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 1.8 h before the sample</li><li>no online analyzer on the sampled stream: onset and correlation tests skipped</li><li>FFC-102.out, FIC-101.out, FIC-101.rsp, FT-101, FT-102, JT-001, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day</li></ul>
 <h2>Data health on the candidate tags</h2>
 <table>
   <tr><th>ID</th><th>Tag</th><th>Check</th><th>Severity</th><th>From</th><th>Detail</th></tr>
-<tr><td>H0001</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-10-28 19:20</td><td>value frozen at 100 for 70 min</td></tr><tr><td>H0002</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-10-30 16:50</td><td>value frozen at 100 for 60 min</td></tr><tr><td>H0003</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-10-30 20:10</td><td>value frozen at 100 for 100 min</td></tr><tr><td>H0004</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-10-31 21:10</td><td>value frozen at 100 for 70 min</td></tr></table>
+<tr><td>H0001</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-11-05 22:40</td><td>value frozen at 100 for 70 min</td></tr><tr><td>H0002</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-11-06 18:30</td><td>value frozen at 100 for 70 min</td></tr><tr><td>H0003</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-11-06 22:40</td><td>value frozen at 100 for 60 min</td></tr></table>
 </main>
 </body>
 </html>

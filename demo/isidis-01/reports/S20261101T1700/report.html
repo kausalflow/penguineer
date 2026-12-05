@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lot S20261027T1700: AT-202 investigation</title>
+<title>Lot S20261101T1700: AT-201 investigation</title>
 <style>
   :root { --ink: #111827; --muted: #6b7280; --line: #e5e7eb; --bad: #b42318; --soft: #f9fafb;
           --high: #067647; --medium: #b54708; --low: #6b7280; }
@@ -34,101 +34,97 @@
 </head>
 <body>
 <main>
-<h1>Lot S20261027T1700: AT-202 high</h1>
-<div class="meta">penguineer 0.5.0 · run 20261128T152114Z-bf0f8e · 2026-11-28 15:21 UTC</div>
+<h1>Lot S20261101T1700: AT-201 low</h1>
+<div class="meta">penguineer 0.5.0 · run 20261205T152707Z-e443e5 · 2026-12-05 15:27 UTC</div>
 
 <p class="lead">
-  AT-202 was <span class="bad">-71 degC</span>
-(spec ≤ -72),
-  sampled at SP-product on 2026-10-27 17:00.
+  AT-201 was <span class="bad">80.5 %</span>
+(spec ≥ 81)
+,
+  sampled at SP-product on 2026-11-01 17:00.
 </p>
 
 <section class="summary">
-  <p>The leading hypothesis, with medium confidence: FT-101 moved high.</p>
-<ul>    <li><code>FT-101</code> <span class="badge medium">medium</span> FT-101 (S-H2) ran 1.24 Nm3/h high from 2026-10-27 14:00, 0 min upstream of the sample point. <span class="cite">[E002]</span></li>
-    <li><code>TT-301</code> <span class="badge medium">medium</span> TT-301 (E-301) ran 12.3 degC high from 2026-10-27 14:00, 0 min upstream of the sample point. <span class="cite">[E003]</span></li>
-    <li><code>JT-001</code> <span class="badge medium">medium</span> JT-001 (EL-101) ran 24.9 % high from 2026-10-27 14:00, 0 min upstream of the sample point. <span class="cite">[E004]</span></li>
+  <p>The leading hypothesis, with high confidence: TT-200 moved low.</p>
+<ul>    <li><code>TT-200</code> <span class="badge high">high</span> TT-200 (S-feed) ran 9.43 degC low from 2026-11-01 14:00, 0 min upstream of the sample point. <span class="cite">[E003, E002]</span></li>
+    <li><code>TT-301</code> <span class="badge medium">medium</span> TT-301 (E-301) ran 13.9 degC high from 2026-11-01 14:00, 0 min upstream of the sample point. <span class="cite">[E004]</span></li>
+    <li><code>JT-001</code> <span class="badge medium">medium</span> JT-001 (EL-101) ran 24.8 % high from 2026-11-01 14:00, 0 min upstream of the sample point. <span class="cite">[E005]</span></li>
 </ul>  <div class="meta">Summary from the template.</div>
 </section>
 
-<img src="evidence/quality.png" alt="AT-202: lot S20261027T1700 against the reference lots">
+<img src="evidence/quality.png" alt="AT-201: lot S20261101T1700 against the reference lots">
 <h2>Hypotheses</h2>
 <div class="card">
-  <h3>#1 FT-101 <span class="badge medium">medium</span></h3>
-  <div class="kind">process · score 0.41 · path S-H2 → S-feed → R-201 → V-301 → E-301 → D-401 → S-product · dead time 0 min</div>
-  <p>FT-101 (S-H2) ran 1.24 Nm3/h high from 2026-10-27 14:00, 0 min upstream of the sample point.</p>
+  <h3>#1 TT-200 <span class="badge high">high</span></h3>
+  <div class="kind">process · score 0.62 · path S-feed → R-201 → V-301 → E-301 → D-401 → S-product · dead time 0 min</div>
+  <p>TT-200 (S-feed) ran 9.43 degC low from 2026-11-01 14:00, 0 min upstream of the sample point.</p>
   <table>
     <tr><th>Test</th><th>Strength</th><th>Detail</th></tr>
     <tr><td>effect size</td>
-        <td><span class="bar" style="width: 11px"></span> 0.14</td>
-        <td>median moved 1.24 (+2.5 reference scales)</td></tr>
+        <td><span class="bar" style="width: 80px"></span> 1.00</td>
+        <td>median moved -9.43 (-6.8 reference scales)</td></tr>
     <tr><td>onset</td>
         <td>not run</td>
         <td>no quality onset</td></tr>
     <tr><td>lag correlation</td>
-        <td><span class="bar" style="width: 70px"></span> 0.88</td>
-        <td>r = +0.88 over 11 earlier lab results</td></tr>
+        <td><span class="bar" style="width: 0px"></span> 0.00</td>
+        <td>r = -0.06 over 6 earlier lab results, sign does not fit the deviation</td></tr>
   </table>
-<img src="evidence/01-FT-101.png" alt="#1 FT-101 shifted 0 min"></div>
+<img src="evidence/01-TT-200.png" alt="#1 TT-200 shifted 0 min"><p class="kind">E002: loop:TIC-201 absorbed a disturbance: TT-201 held, output moved -5.36</p></div>
 <div class="card">
   <h3>#2 TT-301 <span class="badge medium">medium</span></h3>
-  <div class="kind">process · score 0.41 · path E-301 → D-401 → S-product · dead time 0 min</div>
-  <p>TT-301 (E-301) ran 12.3 degC high from 2026-10-27 14:00, 0 min upstream of the sample point.</p>
+  <div class="kind">process · score 0.44 · path E-301 → D-401 → S-product · dead time 0 min</div>
+  <p>TT-301 (E-301) ran 13.9 degC high from 2026-11-01 14:00, 0 min upstream of the sample point.</p>
   <table>
     <tr><th>Test</th><th>Strength</th><th>Detail</th></tr>
     <tr><td>effect size</td>
         <td><span class="bar" style="width: 9px"></span> 0.11</td>
-        <td>median moved 12.3 (+2.4 reference scales)</td></tr>
+        <td>median moved 13.9 (+2.4 reference scales)</td></tr>
     <tr><td>onset</td>
         <td>not run</td>
         <td>no quality onset</td></tr>
     <tr><td>lag correlation</td>
-        <td><span class="bar" style="width: 73px"></span> 0.91</td>
-        <td>r = +0.91 over 11 earlier lab results</td></tr>
+        <td><span class="bar" style="width: 78px"></span> 0.98</td>
+        <td>r = -0.98 over 6 earlier lab results</td></tr>
   </table>
 <img src="evidence/02-TT-301.png" alt="#2 TT-301 shifted 0 min"></div>
 <div class="card">
   <h3>#3 JT-001 <span class="badge medium">medium</span></h3>
-  <div class="kind">process · score 0.35 · path EL-101 → S-H2 → S-feed → R-201 → V-301 → E-301 → D-401 → S-product · dead time 0 min</div>
-  <p>JT-001 (EL-101) ran 24.9 % high from 2026-10-27 14:00, 0 min upstream of the sample point.</p>
+  <div class="kind">process · score 0.36 · path EL-101 → S-H2 → S-feed → R-201 → V-301 → E-301 → D-401 → S-product · dead time 0 min</div>
+  <p>JT-001 (EL-101) ran 24.8 % high from 2026-11-01 14:00, 0 min upstream of the sample point.</p>
   <table>
     <tr><th>Test</th><th>Strength</th><th>Detail</th></tr>
     <tr><td>effect size</td>
-        <td><span class="bar" style="width: 3px"></span> 0.04</td>
-        <td>median moved 24.9 (+2.2 reference scales)</td></tr>
+        <td><span class="bar" style="width: 1px"></span> 0.01</td>
+        <td>median moved 24.8 (+2.0 reference scales)</td></tr>
     <tr><td>onset</td>
         <td>not run</td>
         <td>no quality onset</td></tr>
     <tr><td>lag correlation</td>
-        <td><span class="bar" style="width: 70px"></span> 0.88</td>
-        <td>r = +0.88 over 11 earlier lab results</td></tr>
+        <td><span class="bar" style="width: 76px"></span> 0.95</td>
+        <td>r = -0.95 over 6 earlier lab results</td></tr>
   </table>
 <img src="evidence/03-JT-001.png" alt="#3 JT-001 shifted 0 min"></div>
-<div class="card">
-  <h3>#4 D-401 <span class="badge low">low</span></h3>
-  <div class="kind">unmeasured disturbance · score 0.20 · path D-401 → S-product · dead time 0 min</div>
-  <p>no measured tag upstream moved enough to explain AT-202; something unmeasured changed in D-401 or just before the sample (a catalyst, a fouled surface, a feed component nobody analyzes)</p>
-</div>
 
 <h2>Ruled out</h2>
 <table>
   <tr><th>Candidate</th><th>Why</th></tr>
-<tr><td><code>TT-201</code></td><td>did not move in the lot</td></tr><tr><td><code>TT-200</code></td><td>did not move in the lot</td></tr><tr><td><code>FT-102</code></td><td>did not move in the lot</td></tr></table>
+<tr><td><code>TT-201</code></td><td>held at setpoint by loop:TIC-201 while its output moved -5.36 (-3.1 reference scales)</td></tr><tr><td><code>FT-102</code></td><td>did not move in the lot</td></tr><tr><td><code>FT-101</code></td><td>did not move in the lot</td></tr></table>
 
 <h2>How this was worked out</h2>
 <table>
-  <tr><th>Lot window</th><td>2026-10-27 14:00 to 2026-10-27 17:01 at S-product</td></tr>
+  <tr><th>Lot window</th><td>2026-11-01 14:00 to 2026-11-01 17:01 at S-product</td></tr>
   <tr><th>Quality onset</th><td>unknown</td></tr>
-  <tr><th>Regime</th><td>DRY.bypass = 0, FFC-102.ratio = 0.25, FIC-101.mode = 2, FIC-102.mode = 2, H2.rate = 4, TIC-201.mode = 1, TIC-201.sp = 340</td></tr>
-  <tr><th>Reference lots</th><td>S20261027T0800 (-80.5), S20261027T0500 (-78), S20261027T0200 (-80.5)</td></tr>
+  <tr><th>Regime</th><td>DRY.bypass = 0.9, FFC-102.ratio = 0.25, FIC-101.mode = 2, FIC-102.mode = 2, H2.rate = 14, TIC-201.mode = 1, TIC-201.sp = 435</td></tr>
+  <tr><th>Reference lots</th><td>S20261101T0800 (84.3), S20261101T0500 (84.6), S20261101T0200 (83.1)</td></tr>
   <tr><th>Candidates tested</th><td>6 tags, on a 600 s grid in material time</td></tr>
   <tr><th>Confidence</th><td>Confidence: high when the score is at least 0.4 and 0.025 ahead of the next hypothesis, medium from 0.25. Test weights: effect size 0.5, onset 0.3, lag correlation 0.3. Weights fitted on the homeostat train split (85 scenarios), thresholds chosen on the homeostat validation split (85 scenarios) (homeostat 0.1.0a3, bench plant 4144102c25e7).</td></tr>
 </table>
-<ul><li>some flows_to edges have no dead time; they count as 0 min</li><li>11 earlier lots skipped: different regime</li><li>no online analyzer on the sampled stream: onset and correlation tests skipped</li></ul>
+<ul><li>some flows_to edges have no dead time; they count as 0 min</li><li>no online analyzer on the sampled stream: onset and correlation tests skipped</li></ul>
 <h2>Data health on the candidate tags</h2>
 <table>
   <tr><th>ID</th><th>Tag</th><th>Check</th><th>Severity</th><th>From</th><th>Detail</th></tr>
-<tr><td>H0001</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-10-26 17:10</td><td>value frozen at 100 for 60 min</td></tr></table>
+<tr><td>H0001</td><td><code>JT-001</code></td><td>flatline</td><td>warning</td><td>2026-10-31 21:10</td><td>value frozen at 100 for 70 min</td></tr></table>
 </main>
 </body>
 </html>
