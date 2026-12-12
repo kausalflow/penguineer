@@ -2,7 +2,7 @@
 
 AT-202 was **-63 degC** (spec high -72), sampled at SP-product on 2026-11-22 08:00 UTC.
 
-penguineer 0.5.0, run 20261205T152704Z-b4b25c.
+penguineer 0.5.0, run 20261212T215525Z-824667.
 
 ## Summary
 
@@ -17,7 +17,7 @@ _Summary from the template._
 | # | Cause | Kind | Score | Confidence | Summary |
 |---|---|---|---|---|---|
 | 1 | `DRY.bypass` | regime change | 1.00 | high | The regime changed from 2026-11-22 03:30 to 06:30 (DRY.bypass 0.9 to 0, H2.rate 14 to 4, TIC-201.sp 435 to 340), 1.5 h before the sample; the lot was made during it or right after it. |
-| 2 | `TT-301` | process | 0.36 | medium | TT-301 (E-301) ran 9.94 degC high from 2026-11-22 05:00, 0 min upstream of the sample point. |
+| 2 | `TT-301` | process | 0.39 | medium | TT-301 (E-301) ran 9.94 degC high from 2026-11-22 05:00, 0 min upstream of the sample point. |
 
 ### #1 DRY.bypass
 
@@ -30,9 +30,9 @@ Path: DRY.bypass, dead time 0 min.
 
 Path: E-301 → D-401 → S-product, dead time 0 min.
 
-- effect size: 0.02, median moved 9.94 (+2.1 reference scales)
+- effect size: 0.07, median moved 9.94 (+2.3 reference scales)
 - onset: not run, no quality onset
-- lag correlation: 0.92, r = +0.92 over 12 earlier lab results
+- lag correlation: 0.93, r = +0.93 over 8 earlier lab results
 
 ![#2 TT-301 shifted 0 min](evidence/02-TT-301.png)
 
