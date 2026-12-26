@@ -1,7 +1,7 @@
 {
   "penguineer_version": "0.5.0",
-  "run_id": "20261219T114701Z-42e574",
-  "created_at": "2026-12-19T11:47:01Z",
+  "run_id": "20261226T124602Z-6594cc",
+  "created_at": "2026-12-26T12:46:03Z",
   "event": {
     "lot": "S20261127T1100",
     "property": "AT-202",
@@ -184,7 +184,7 @@
   ],
   "notes": [
     "some flows_to edges have no dead time; they count as 0 min",
-    "18 earlier lots skipped: different regime",
+    "7 earlier lots skipped: different regime",
     "no online analyzer on the sampled stream: onset and correlation tests skipped",
     "FFC-102.out, FIC-101.rsp, FT-101, FT-102, JT-001, TIC-201.out, TT-301 follow the day cycle (24.66 h): each is compared with its usual level at that time of day"
   ],
